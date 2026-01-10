@@ -1,2 +1,12 @@
+# Eclipse
+.settings/
+.classpath
+.project
+
+# compiled
 bin/
-**/*.class
+*.class
+
+# misc
+*.xlsx
+
