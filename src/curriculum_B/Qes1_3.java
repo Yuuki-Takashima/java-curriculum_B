@@ -26,18 +26,23 @@ public class Qes1_3 {
 
     // 全体の流れ
     private void run() {
-        // 問1
-        if (!checkNameInput()) {
-            return;
-        }
+        try {
+            // 問1
+            if (!checkNameInput()) {
+                return;
+            }
 
-        // 問2
-        if (!checkAlphaNumeric()) {
-            return;
-        }
+            // 問2
+            if (!checkAlphaNumeric()) {
+                return;
+            }
 
-        // 問3
-        playJanken();
+            // 問3
+            playJanken();
+
+        } finally {
+            scanner.close();
+        }
     }
 
     /*-------------------------------------------------------------------------------
@@ -143,6 +148,7 @@ public class Qes1_3 {
                 System.out.println("やるやん。");
                 System.out.println("次は俺にリベンジさせて");
                 break;
+
             /*-------------------------------------------------------------------------------
             《問3-3》
             ［概要］ 負け判定処理
